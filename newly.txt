@@ -2,3 +2,4 @@ Updated this file with some sentence and creating merge conflict now trying to t
 
 Now merging without causing merge conflict
 Checking how fetch works
+Understanding how pull works
